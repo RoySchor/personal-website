@@ -36,6 +36,18 @@ const Contact: React.FC = () => {
       </p>
 
       <p className="section-text">
+        Prefer to talk?{" "}
+        <a
+          href="/meet/"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="contact-email-link"
+        >
+          Book a time on my calendar
+        </a>
+      </p>
+
+      <p className="section-text">
         Want to skip the form? Just email me:{" "}
         <a href="mailto:royschor@gmail.com" className="contact-email-link">
           royschor@gmail.com

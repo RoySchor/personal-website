@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Book a time to talk with Roy Schor." />
+    <link rel="shortcut icon" type="image/jpeg" href="/assets/Headshot-favicon.jpg" />
+    <title>Book a time | Roy Schor</title>
+    <style>
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        background: #f7f5f2;
+        color: #222;
+        font-family: "Courier New", Courier, monospace;
+        line-height: 1.5;
+      }
+      main {
+        max-width: 1000px;
+        margin: 0 auto;
+        padding: 48px 20px;
+      }
+      h1 {
+        margin: 0;
+        font-size: 40px;
+        line-height: 1.1;
+      }
+      p {
+        margin: 12px 0 0;
+        font-size: 18px;
+      }
+      a {
+        color: #6b4c9a;
+        font-weight: bold;
+      }
+      .email {
+        white-space: nowrap;
+      }
+      #copy-email {
+        /* Padding gives the small icon a finger-sized tap area without moving the text. */
+        margin: -12px -8px;
+        padding: 12px;
+        border: 0;
+        background: none;
+        color: #6b4c9a;
+        cursor: pointer;
+        vertical-align: middle;
+      }
+      #copy-email svg {
+        display: block;
+        width: 16px;
+        height: 16px;
+        fill: none;
+        stroke: currentColor;
+        stroke-width: 2;
+      }
+      #copy-status {
+        font-size: 14px;
+      }
+      .booking {
+        display: block;
+        width: 100%;
+        height: 700px;
+        margin: 32px 0;
+        background: white;
+        border: 2px solid rgba(0, 0, 0, 0.1);
+        border-radius: 8px;
+      }
+      @media (max-width: 600px) {
+        main {
+          padding: 28px 14px;
+        }
+        h1 {
+          font-size: 32px;
+        }
+        p {
+          font-size: 16px;
+        }
+        /* Tall enough that phones scroll the page, not a second scroll area inside it. */
+        .booking {
+          height: 1300px;
+          margin: 24px 0 0;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>Roy Schor</h1>
+      <p>Pick a time that works for you and I'll see you then.</p>
+      <p>
+        Nothing fits? Email me at
+        <span class="email">
+          <a href="mailto:royschor@gmail.com">royschor@gmail.com</a>
+          <button
+            id="copy-email"
+            type="button"
+            aria-label="Copy email"
+            title="Copy email"
+          >
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <rect x="9" y="9" width="12" height="12" rx="2" />
+              <path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1" />
+            </svg>
+          </button>
+        </span>
+        <span id="copy-status" role="status"></span>
+      </p>
+      <p><a href="/">Explore my 3D website &rarr;</a></p>
+
+      <iframe
+        class="booking"
+        title="Book a time with Roy Schor"
+        src="https://calendar.google.com/calendar/appointments/schedules/AcZssZ3_rlSRxyqgTsYfXuM6JV2_OKgFo-lD8V_9XxQ3Cy7yp47mRvgjLoK1G2a4mm4Y6sNICsiugCRJ?gv=true"
+      ></iframe>
+    </main>
+    <script type="module">
+      const status = document.getElementById("copy-status");
+      let clearTimer;
+
+      document.getElementById("copy-email").addEventListener("click", async () => {
+        try {
+          await navigator.clipboard.writeText("royschor@gmail.com");
+          status.textContent = "Copied!";
+        } catch (error) {
+          console.error("Could not copy email", error);
+          status.textContent = "Couldn't copy";
+        }
+        clearTimeout(clearTimer);
+        clearTimer = setTimeout(() => (status.textContent = ""), 2000);
+      });
+    </script>
+  </body>
+</html>
