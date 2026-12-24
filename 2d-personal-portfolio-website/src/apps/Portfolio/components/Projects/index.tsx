@@ -49,6 +49,13 @@ const projects: Project[] = [
     ],
   },
   {
+    title: "Claude Dashboard",
+    subtitle: "Python, Shell, tmux, Claude Code Hooks",
+    description:
+      "Developed an event-driven terminal application for managing concurrent AI coding sessions, adopted by Justworks Engineering and integrated into internal developer tooling.",
+    links: [],
+  },
+  {
     title: "Website Development",
     description:
       "I design and build user-friendly websites tailored to specific client needs. My focus is on creating sites that are easy to maintain and update with minimal effort. Here are a few highlights:",
