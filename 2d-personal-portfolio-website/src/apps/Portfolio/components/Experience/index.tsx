@@ -18,16 +18,18 @@ const jobs: Job[] = [
   {
     company: "Justworks",
     role: "Full-Stack Software Engineer",
-    team: "Global Payroll Team",
+    team: "Payroll Tax Unit",
     location: "New York, NY",
     period: "July 2024 - Present",
     description:
-      "I design scalable systems that streamline operations, reduce costs, and drive multimillion-dollar revenue growth.",
+      "Building payroll, compliance, and money-movement systems supporting $30B+ in annual payroll volume across 15,000+ businesses globally.",
     bullets: [
-      "Co-architected and deployed a full-stack Power of Attorney (POA) document workflow integrating DocuSign APIs, automating processes to save 11,000+ operational hours and cut annual costs by ~$300,000.",
-      "Led end-to-end design and implementation of a high-performance rates processing tool with dynamic inline editing, scaling to 300,000+ customer rates and supporting $50M+ in annual revenue.",
-      "Unifying three distinct payroll systems (two domestic, one international) unblocking cross-functional product development and enabling platform extensibility.",
-      "Engineered secure, high-throughput integrations across 8+ microservices (Ruby, Go, SQL), achieving 99%+ request success while handling 20M+ API requests per week.",
+      "Architecting a multi-agent AI system to deliver validated tax and compliance explanations for historical and projected paychecks, leveraging RAG, structured outputs, and automated LLM evaluations.",
+      "Developing the company's first MCP server for business operations, connecting AI agents to select internal tools.",
+      "Modernizing payroll infrastructure by unifying orchestration across three domestic and international payroll systems through Temporal.",
+      "Designed and delivered a Power of Attorney (POA) document automation workflow, saving 11,000+ operational hours and ~$300K annually.",
+      "Architected a State Unemployment Insurance (SUI) rate management platform supporting 300,000+ customer tax rates and $50M+ in annual revenue.",
+      "Engineered secure payroll integrations across 8+ microservices supporting 50M+ weekly API requests.",
     ],
   },
   {
@@ -38,8 +40,7 @@ const jobs: Job[] = [
     period: "June 2023 - August 2023",
     bullets: [
       "Solved pertinent issues facing internal customers scoped to front-end, back-end, and test bench.",
-      "Architected project workflow, developed an MVP, and deployed it to production.",
-      "Used weekly by over 4 internal teams to access customer-critical information.",
+      "Designed and delivered a Temporal-based internal tool adopted by 4+ teams to access customer-critical data asynchronously processed through Kafka.",
     ],
   },
   {
@@ -50,7 +51,7 @@ const jobs: Job[] = [
     period: "June 2022 - August 2022",
     bullets: [
       "Revamped a legacy production script into a dynamic front-end Workers' Compensation tool that was integrated with the back-end.",
-      "Spearheaded two company-wide panels and led two high-impact intern hackathons, driving internal innovation.",
+      "Organized two company-wide panels and led two engineering hackathons.",
     ],
   },
 ];
